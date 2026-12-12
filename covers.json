@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "cover_version": 2,
+  "catalog_sha256": "8cbec75537cae59f72c41b45c99ec7ea6bb4b1111d0abf8e9667b7e89ac6a49f",
+  "asset": {
+    "name": "Fenix-Kapaklar-v2.fnx",
+    "url": "https://github.com/rhntn/fenix-store/releases/download/kapaklar-v2/Fenix-Kapaklar-v2.fnx",
+    "size_bytes": 177146723,
+    "sha256": "6c59c5a0e2f962ea7e3792d9f239c8655ad519f3d2c3dacd2cb9aaea1e4b072e",
+    "slots": 15866
+  }
+}
