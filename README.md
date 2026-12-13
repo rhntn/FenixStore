@@ -14,5 +14,5 @@ Thousands of games, a Turkish and English interface, and a growing library. Disc
 
 ## Ekran Görüntüleri | Screenshots
 
-![Ana menü / Home](fenix-home.webp)
-![Oyun kataloğu / Game catalog](fenix-catalog.webp)
+![Ana menü / Home](assets/fenix-home.webp)
+![Oyun kataloğu / Game catalog](assets/fenix-catalog.webp) 
