@@ -1,5 +1,5 @@
 FENIX-UPDATE-2
-version=0.52.0
-pkg=https://github.com/rhntn/FenixStore/releases/download/v0.52.0/fenix_store_v00.52.pkg
-size=23102064
-sha256=e45c2993941d4f1f3631850ff99f92eca4f0da807ccc193fb65fca3790a20145
+version=0.53.0
+pkg=https://github.com/rhntn/FenixStore/releases/download/v0.53.0/fenix_store_v00.53.pkg
+size=23109744
+sha256=c761eecad96919f7705a5eddd9cd22d1cf7f38d302027b034539146198d20524
