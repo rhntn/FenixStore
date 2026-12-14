@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "cover_version": 3,
+  "cover_version": 4,
   "catalog_sha256": "a1c8506514b08c860c8e635a7a09d6838e78004413b1806bfe8a9729e9470cf6",
   "asset": {
-    "name": "Fenix-Kapaklar-v3.fnx",
-    "url": "https://github.com/rhntn/FenixStore/releases/download/v0.58.0/Fenix-Kapaklar-v3.fnx",
-    "size_bytes": 266815080,
-    "sha256": "3b26e9a0956437fbc68e4542b55d5722c5e33c8ba3b2a84d7740aacbe167b526",
+    "name": "zcovers-00.59.fnx",
+    "url": "https://github.com/rhntn/FenixStore/releases/download/v0.59.0/zcovers-00.59.fnx",
+    "size_bytes": 237465570,
+    "sha256": "9350a861a9d034734116fe8a1aa5c39f6fe21d2429c6cce9a7e1ad82e6f1c0fb",
     "slots": 17676
   }
 }
