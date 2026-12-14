@@ -1,7 +1,7 @@
 <p align="center">
   <img width="480" alt="Fenix Store" src="https://github.com/user-attachments/assets/bccf36c1-b4b8-4cdd-80c7-9fc7b4df144e" />
 </p>    
-
+<br />
 ## Fenix Store - Ücretsiz PlayStation 3 (PS3) Oyun Mağazası     
 
 Binlerce oyun, Türkçe ve İngilizce arayüz, sürekli genişleyen bir kütüphane.
