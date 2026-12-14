@@ -4,15 +4,15 @@
 
 ## Fenix Store | Ücretsiz PlayStation 3 (PS3) Oyun Mağazası     
 
-
 Binlerce oyun, Türkçe ve İngilizce arayüz, sürekli genişleyen bir kütüphane.  
+<br /><br />
 
 ## Fenix Store | Free PlayStation 3 (PS3) Game Store
 
 Thousands of games, a Turkish and English interface, and a growing library.  
-
+<br />
 [Son sürümü indir · Download the latest release](https://github.com/rhntn/FenixStore/releases/latest)   
-
+<br /><br />
 ## Ekran Görüntüleri | Screenshots
 
 <img width="480" alt="ss2" src="https://github.com/user-attachments/assets/229dc18f-d3ae-4dfc-8f7a-9a9ad45cf208" />
