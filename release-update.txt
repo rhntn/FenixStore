@@ -1,5 +1,5 @@
 FENIX-UPDATE-2
-version=01.02
-pkg=https://github.com/rhntn/FenixStore/releases/download/01.02/Fenix-Store-PS3-01.02.pkg
-size=23606464
-sha256=26d7567365029b7c152d18d0fa6b69ca79a074d28a6ea15c2e99908205db95df
+version=01.03
+pkg=https://github.com/rhntn/FenixStore/releases/download/01.03/Fenix-Store-PS3-01.03.pkg
+size=9820016
+sha256=8b4f372166b88f20410441758263d22259f3eda2bbd87d64badefc74fd600070
