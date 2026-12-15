@@ -13,12 +13,10 @@ Binlerce oyun, Türkçe ve İngilizce arayüz, sürekli genişleyen bir kütüph
 <br />
 ## Ekran Görüntüleri
 
-<img width="360" alt="ss6" src="https://github.com/user-attachments/assets/3a6a6ccc-3ce9-4ef7-b934-27bbc9fca283" />
-<img width="360" alt="ss2" src="https://github.com/user-attachments/assets/229dc18f-d3ae-4dfc-8f7a-9a9ad45cf208" />
-<img width="360" alt="ss" src="https://github.com/user-attachments/assets/5e21a2f4-94d2-49aa-bc25-7c7efe2b8aee" />
-<img width="360" alt="ss4" src="https://github.com/user-attachments/assets/6e9b7ad7-a29d-44e3-b566-9393b6e79438" />
-<img width="360" alt="ss3" src="https://github.com/user-attachments/assets/80a4f76b-0b0c-4e3a-8d49-774238eecb33" />
-<img width="360" alt="ss5" src="https://github.com/user-attachments/assets/a8967d83-4620-4158-8fc5-521737258c5d" />
+<img width="360" alt="Ekran görüntüsü 2026-12-15 173211" src="https://github.com/user-attachments/assets/225e2d32-9e7e-4e7d-8512-c5a26c1c5525" />
+<img width="360" alt="Ekran görüntüsü 2026-12-15 173649" src="https://github.com/user-attachments/assets/3a35785c-aaf8-4302-995a-c95669ff5822" />
+<img width="360" alt="Ekran görüntüsü 2026-12-15 173511" src="https://github.com/user-attachments/assets/4342a118-fb3f-49e4-a36c-5e143cb73163" />
+<img width="360" alt="Ekran görüntüsü 2026-12-15 173406" src="https://github.com/user-attachments/assets/9eab393c-8887-4781-99b2-c1e1c5d6f7d5" />
 
 <br /><br />
 ## Fenix Store - Free PlayStation 3 (PS3) Game Store
@@ -31,10 +29,8 @@ Thousands of games, a Turkish and English interface, and a growing library.
 <br />
 ## Screenshots
 
-<img width="360" alt="ss6" src="https://github.com/user-attachments/assets/3a6a6ccc-3ce9-4ef7-b934-27bbc9fca283" />
-<img width="360" alt="ss2" src="https://github.com/user-attachments/assets/229dc18f-d3ae-4dfc-8f7a-9a9ad45cf208" />
-<img width="360" alt="ss" src="https://github.com/user-attachments/assets/5e21a2f4-94d2-49aa-bc25-7c7efe2b8aee" />
-<img width="360" alt="ss4" src="https://github.com/user-attachments/assets/6e9b7ad7-a29d-44e3-b566-9393b6e79438" />
-<img width="360" alt="ss3" src="https://github.com/user-attachments/assets/80a4f76b-0b0c-4e3a-8d49-774238eecb33" />
-<img width="360" alt="ss5" src="https://github.com/user-attachments/assets/a8967d83-4620-4158-8fc5-521737258c5d" />
+<img width="360" alt="Ekran görüntüsü 2026-12-15 173717" src="https://github.com/user-attachments/assets/47ad16b2-76c9-4fd0-ae33-94e91a2c9911" />
+<img width="360" alt="Ekran görüntüsü 2026-12-15 173726" src="https://github.com/user-attachments/assets/ac3309e4-7aa8-4557-a475-f5fb0f560d87" />
+<img width="360" alt="Ekran görüntüsü 2026-12-15 173759" src="https://github.com/user-attachments/assets/d19169cf-99c1-489f-ae81-e7f4784ab051" />
+<img width="360" alt="Ekran görüntüsü 2026-12-15 173812" src="https://github.com/user-attachments/assets/c9dd6990-7076-4b1d-8007-ece31c8cfc3c" />
 
