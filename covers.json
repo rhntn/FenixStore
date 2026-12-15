@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "cover_version": 4,
-  "catalog_sha256": "a1c8506514b08c860c8e635a7a09d6838e78004413b1806bfe8a9729e9470cf6",
+  "catalog_sha256": "afac58aab175d737be443552d0b3bec122e2ca861a7781489ce676e9b0d2d54a",
   "asset": {
     "name": "zcovers-00.59.fnx",
     "url": "https://github.com/rhntn/FenixStore/releases/download/v0.59.0/zcovers-00.59.fnx",
