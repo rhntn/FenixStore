@@ -1,3 +1,0 @@
-FENIX-DATA-1
-revision=1
-base=https://github.com/rhntn/FenixStore/releases/download/01.04/

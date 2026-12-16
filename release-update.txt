@@ -1,5 +1,0 @@
-FENIX-UPDATE-2
-version=01.05
-pkg=https://github.com/rhntn/FenixStore/releases/download/01.05/Fenix-Store-PS3-01.05.pkg
-size=9820976
-sha256=1e5d73f5976bf655a6a23b8c92938854625d2110581df4e8d7a031e2b04d634d
