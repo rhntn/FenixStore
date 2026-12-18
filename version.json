@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "version": "01.08.4",
-  "pkg": "https://github.com/rhntn/FenixStore/releases/download/01.08.4/Fenix-Store-PS3-01.08.4.pkg",
-  "size": 9848752,
-  "sha256": "8e3e322e168de1650babc6851dce1f060510a89d946702efbab43f38a8dd6dac",
+  "version": "01.08.5",
+  "pkg": "https://github.com/rhntn/FenixStore/releases/download/01.08.5/Fenix-Store-PS3-01.08.5.pkg",
+  "size": 9851120,
+  "sha256": "5d658d24f485a5771f0e5dba4c4486f067921784eb5e1ead31db22dcb5904745",
   "catalog_revision": 4,
   "catalog": "https://github.com/rhntn/FenixStore/releases/download/01.08.1/zcatalog.fnx",
   "covers": "https://github.com/rhntn/FenixStore/releases/download/01.08.1/zcovers.fnx"
