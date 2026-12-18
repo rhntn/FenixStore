@@ -5,6 +5,6 @@
   "size": 9851120,
   "sha256": "5d658d24f485a5771f0e5dba4c4486f067921784eb5e1ead31db22dcb5904745",
   "catalog_revision": 5,
-  "catalog": "https://github.com/rhntn/FenixStore/releases/download/catalog-test-r5/zcatalog.fnx",
-  "covers": "https://github.com/rhntn/FenixStore/releases/download/01.08.1/zcovers.fnx"
+  "catalog": "https://github.com/rhntn/FenixStore/releases/download/01.08.5/zcatalog.fnx",
+  "covers": "https://github.com/rhntn/FenixStore/releases/download/01.08.5/zcovers.fnx"
 }
