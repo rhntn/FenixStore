@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "version": "01.08.20",
-  "pkg": "https://github.com/rhntn/FenixStore/releases/download/01.08.20/Fenix-Store-PS3-01.08.20.pkg",
-  "size": 9855792,
-  "sha256": "a9712cd3f6901aef647bdc374ea721c195511ae22f49801605d2b683f0648bf7",
+  "version": "01.08.21",
+  "pkg": "https://github.com/rhntn/FenixStore/releases/download/01.08.21/Fenix-Store-PS3-01.08.21.pkg",
+  "size": 9856624,
+  "sha256": "a83c637cb7a49189a76b5253992e9c73d8180cb2f4d01dda624995c51106ca93",
   "catalog_revision": 14,
-  "catalog": "https://github.com/rhntn/FenixStore/releases/download/01.08.20/zcatalog.fnx",
-  "covers": "https://github.com/rhntn/FenixStore/releases/download/01.08.20/zcovers.fnx"
+  "catalog": "https://github.com/rhntn/FenixStore/releases/download/01.08.21/zcatalog.fnx",
+  "covers": "https://github.com/rhntn/FenixStore/releases/download/01.08.21/zcovers.fnx"
 }
