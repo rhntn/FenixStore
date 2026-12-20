@@ -4,7 +4,7 @@
   "pkg": "https://github.com/rhntn/FenixStore/releases/download/01.08.29/Fenix-Store-PS3-01.08.29.pkg",
   "size": 9858672,
   "sha256": "65348ae70d308bcb08d87ca9f40c5571563a4641357cac7212491eb16ae5674f",
-  "catalog_revision": 17,
-  "catalog": "https://github.com/rhntn/FenixStore/releases/download/catalog-r17-test/zcatalog.fnx",
+  "catalog_revision": 18,
+  "catalog": "https://github.com/rhntn/FenixStore/releases/download/catalog-r18-test/zcatalog.fnx",
   "covers": "https://github.com/rhntn/FenixStore/releases/download/01.08.29/zcovers.fnx"
 }
